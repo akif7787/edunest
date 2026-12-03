@@ -1,0 +1,499 @@
+{
+  "checks": [
+    "390px drawer, catalog enrolment, bKash, invoice, lesson, notes, flashcard, 5/5 quiz and certificate",
+    "Teacher academy, admin approval, lesson/quiz builder, publish, enrolment approval, Nagad, payout, admin user and ticket decisions",
+    "Failed-payment retry flow",
+    "54 responsive page checks: 320–1920px, no horizontal page overflow, warm light palette, non-sticky headers",
+    "Lenis wheel glide, full-page reveal sweep, ticker pause/resume",
+    "Reduced-motion disables Lenis and ticker motion"
+  ],
+  "results": [
+    {
+      "path": "/",
+      "width": 320,
+      "scroll": 305,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/dashboard",
+      "width": 320,
+      "scroll": 305,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/teacher/dashboard",
+      "width": 320,
+      "scroll": 305,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/admin/dashboard",
+      "width": 320,
+      "scroll": 305,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/browse-courses",
+      "width": 320,
+      "scroll": 305,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/login",
+      "width": 320,
+      "scroll": 305,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": null
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "scroll": 375,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/dashboard",
+      "width": 390,
+      "scroll": 375,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/teacher/dashboard",
+      "width": 390,
+      "scroll": 375,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/admin/dashboard",
+      "width": 390,
+      "scroll": 375,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/browse-courses",
+      "width": 390,
+      "scroll": 375,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/login",
+      "width": 390,
+      "scroll": 375,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": null
+    },
+    {
+      "path": "/",
+      "width": 640,
+      "scroll": 625,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/dashboard",
+      "width": 640,
+      "scroll": 625,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/teacher/dashboard",
+      "width": 640,
+      "scroll": 625,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/admin/dashboard",
+      "width": 640,
+      "scroll": 625,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/browse-courses",
+      "width": 640,
+      "scroll": 625,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/login",
+      "width": 640,
+      "scroll": 625,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": null
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "scroll": 753,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/dashboard",
+      "width": 768,
+      "scroll": 753,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/teacher/dashboard",
+      "width": 768,
+      "scroll": 753,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/admin/dashboard",
+      "width": 768,
+      "scroll": 753,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/browse-courses",
+      "width": 768,
+      "scroll": 753,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/login",
+      "width": 768,
+      "scroll": 753,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": null
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "scroll": 1009,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/dashboard",
+      "width": 1024,
+      "scroll": 1009,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/teacher/dashboard",
+      "width": 1024,
+      "scroll": 1009,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/admin/dashboard",
+      "width": 1024,
+      "scroll": 1009,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/browse-courses",
+      "width": 1024,
+      "scroll": 1009,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/login",
+      "width": 1024,
+      "scroll": 1024,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": null
+    },
+    {
+      "path": "/",
+      "width": 1025,
+      "scroll": 1010,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/dashboard",
+      "width": 1025,
+      "scroll": 1010,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/teacher/dashboard",
+      "width": 1025,
+      "scroll": 1025,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/admin/dashboard",
+      "width": 1025,
+      "scroll": 1025,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/browse-courses",
+      "width": 1025,
+      "scroll": 1010,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/login",
+      "width": 1025,
+      "scroll": 1025,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": null
+    },
+    {
+      "path": "/",
+      "width": 1280,
+      "scroll": 1265,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/dashboard",
+      "width": 1280,
+      "scroll": 1265,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/teacher/dashboard",
+      "width": 1280,
+      "scroll": 1280,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/admin/dashboard",
+      "width": 1280,
+      "scroll": 1280,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/browse-courses",
+      "width": 1280,
+      "scroll": 1265,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/login",
+      "width": 1280,
+      "scroll": 1280,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": null
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "scroll": 1425,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/dashboard",
+      "width": 1440,
+      "scroll": 1425,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/teacher/dashboard",
+      "width": 1440,
+      "scroll": 1440,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/admin/dashboard",
+      "width": 1440,
+      "scroll": 1440,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/browse-courses",
+      "width": 1440,
+      "scroll": 1425,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/login",
+      "width": 1440,
+      "scroll": 1440,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": null
+    },
+    {
+      "path": "/",
+      "width": 1920,
+      "scroll": 1905,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/dashboard",
+      "width": 1920,
+      "scroll": 1905,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/teacher/dashboard",
+      "width": 1920,
+      "scroll": 1920,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/admin/dashboard",
+      "width": 1920,
+      "scroll": 1920,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/student/browse-courses",
+      "width": 1920,
+      "scroll": 1905,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": "relative"
+    },
+    {
+      "path": "/login",
+      "width": 1920,
+      "scroll": 1920,
+      "background": "rgb(255, 247, 237)",
+      "htmlOverflow": "clip",
+      "bodyOverflow": "clip",
+      "header": null
+    }
+  ],
+  "exceptions": []
+}

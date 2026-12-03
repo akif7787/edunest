@@ -1,0 +1,25 @@
+Installed the linear-precision design system:
+  unchanged .claude/skills/unslop/SKILL.md
+  unchanged CLAUDE.md
+  unchanged AGENTS.md
+  unchanged .agents/skills/unslop/SKILL.md
+  unchanged .cursor/rules/unslop.mdc
+  unchanged .github/copilot-instructions.md
+  unchanged .cursorrules
+  unchanged .windsurfrules
+  unchanged .clinerules
+  unchanged .mcp.json
+  unchanged opencode.json
+  unchanged .cursor/mcp.json
+  unchanged .vscode/mcp.json
+  unchanged .zed/settings.json
+  unchanged .claude-plugin/plugin.json
+
+Next: run npx -y unslop-mcp audit . before your agent writes more UI.
+
+★ Fighting AI UI slop? Star Unslop on GitHub:
+  https://github.com/avivgerz-hue/unslop
+  Instant terminal star: gh repo star avivgerz-hue/unslop
+
+Example Design Craft badge (run audit to get your grade):
+  [![Unslop Design Craft](https://img.shields.io/badge/Unslop_Craft-Grade_A%2B-f97316)](https://github.com/avivgerz-hue/unslop)

@@ -1,0 +1,23 @@
+import type {StudyState} from './study';
+export type DemoRole = 'student' | 'teacher' | 'admin';
+export type DemoQuestion = {question:string; options:string[]; correct:number};
+export type DemoCourse = { title: string; description: string; lesson: string; quizQuestion: string; quizCorrect: string; published: boolean; lessonTitles?: string[]; questions?: DemoQuestion[]; price?:string };
+export type DemoAttempt = { deadline: number; answers: Record<number, number>; submitted: boolean; score: number; questions?: DemoQuestion[] };
+export type DemoOrder = { courseIndex: number; method: string; status: 'success' | 'failed'; date?:string; price?:string };
+export type DemoState = {
+  study: StudyState;
+  academy: { name: string; status: 'pending' | 'approved' | 'rejected' } | null;
+  course: DemoCourse | null;
+  enrolled: number[];
+  orders: DemoOrder[];
+  attempts: Record<string, DemoAttempt>;
+  completedLessons: (string | number)[];
+  wishlist: number[];
+  records: Record<string, string[]>;
+  payoutMethod: string;
+  payoutRequested: boolean;
+  studentApproved: boolean;
+  ticketStatus: 'open' | 'resolved';
+  userStatus: 'active' | 'suspended';
+  planName: string;
+};

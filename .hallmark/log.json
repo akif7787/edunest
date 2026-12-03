@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "mode": "redesign",
+  "depth": "polish",
+  "scope": "site",
+  "theme": "locked DESIGN_SYSTEM.md",
+  "before": {
+    "fail": 230,
+    "reflex": 143
+  },
+  "after": {
+    "fail": 19,
+    "reflex": 41
+  },
+  "report": "DESIGN-POLISH-REPORT.md",
+  "review": "In-thread; no subagent harness used."
+}

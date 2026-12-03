@@ -1,0 +1,92 @@
+
+> edunest@1.0.0 test
+> node --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: grading requires 60 percent and checks answer positions
+ok 1 - grading requires 60 percent and checks answer positions
+  ---
+  duration_ms: 2.791917
+  type: 'test'
+  ...
+# Subtest: published demo course data and authored questions stay associated
+ok 2 - published demo course data and authored questions stay associated
+  ---
+  duration_ms: 0.488208
+  type: 'test'
+  ...
+# Subtest: revenue includes successful orders only and preserves the recorded amount
+ok 3 - revenue includes successful orders only and preserves the recorded amount
+  ---
+  duration_ms: 0.487458
+  type: 'test'
+  ...
+# Subtest: lesson rewards and daily goals are durable and idempotent
+ok 4 - lesson rewards and daily goals are durable and idempotent
+  ---
+  duration_ms: 3.0045
+  type: 'test'
+  ...
+# Subtest: streak survives yesterday, expires after a gap, handles month boundaries
+ok 5 - streak survives yesterday, expires after a gap, handles month boundaries
+  ---
+  duration_ms: 0.162833
+  type: 'test'
+  ...
+# Subtest: passing quiz earns once, a failed quiz gives activity without XP
+ok 6 - passing quiz earns once, a failed quiz gives activity without XP
+  ---
+  duration_ms: 0.146333
+  type: 'test'
+  ...
+# Subtest: focus completion rewards only an elapsed session and cannot be replayed
+ok 7 - focus completion rewards only an elapsed session and cannot be replayed
+  ---
+  duration_ms: 0.191875
+  type: 'test'
+  ...
+# Subtest: whole demo course unlocks Bookworm and third consecutive day unlocks On Fire
+ok 8 - whole demo course unlocks Bookworm and third consecutive day unlocks On Fire
+  ---
+  duration_ms: 0.083333
+  type: 'test'
+  ...
+# Subtest: guide distinguishes roles, enrolment, real-payment limitations and quiz rules
+ok 9 - guide distinguishes roles, enrolment, real-payment limitations and quiz rules
+  ---
+  duration_ms: 9.720792
+  type: 'test'
+  ...
+# Subtest: Bengali and Banglish receive grounded Bengali help
+ok 10 - Bengali and Banglish receive grounded Bengali help
+  ---
+  duration_ms: 3.810125
+  type: 'test'
+  ...
+# Subtest: specific courses and follow-up prices preserve context and demo amounts
+ok 11 - specific courses and follow-up prices preserve context and demo amounts
+  ---
+  duration_ms: 0.37475
+  type: 'test'
+  ...
+# Subtest: unknown questions are not fabricated and private data is not claimed
+ok 12 - unknown questions are not fabricated and private data is not claimed
+  ---
+  duration_ms: 1.429583
+  type: 'test'
+  ...
+# Subtest: every returned destination exists and uses a local route
+ok 13 - every returned destination exists and uses a local route
+  ---
+  duration_ms: 0.980042
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 363.920833

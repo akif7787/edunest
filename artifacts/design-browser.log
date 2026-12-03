@@ -1,0 +1,6 @@
+PASS 390px drawer, catalog enrolment, bKash, invoice, lesson, notes, flashcard, 5/5 quiz and certificate
+PASS Teacher academy, admin approval, lesson/quiz builder, publish, enrolment approval, Nagad, payout, admin user and ticket decisions
+PASS Failed-payment retry flow
+PASS 54 responsive page checks: 320–1920px, no horizontal page overflow, warm light palette, non-sticky headers
+PASS Lenis wheel glide, full-page reveal sweep, ticker pause/resume
+PASS Reduced-motion disables Lenis and ticker motion

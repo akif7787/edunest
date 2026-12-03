@@ -1,0 +1,140 @@
+render tier: 20 screenshots in /Users/ahanafakif/Desktop/EDUNEST CODE/.hallmark/shots (1280x800, 1440x900, 1920x1080 folds; 1440 and 375 full pages)
+components/App.tsx
+  FAIL 19 :33 dash "—" in copy | fix: A comma, a colon, a full stop or parentheses; never a dash
+  FAIL 54 :35 eyebrow "FOR STUDENTS" before <h2> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+  FAIL 54 :36 eyebrow "FOR TEACHERS" before <h2>
+  FAIL 54 :41 eyebrow "GROW AT YOUR OWN PACE" before <h2>
+  FAIL 54 :41 eyebrow "THE FREE PLAN" before <h3>
+  FAIL 54 :44 eyebrow "Join EduNest" before <h1>
+  FAIL 54 :45 eyebrow "FREE PLAN" before <h2>
+  FAIL 54 :45 eyebrow "DEMO ARTICLE" before <h3>
+  FAIL 54 :50 eyebrow "DEMO ACTIVITY" before <h4>
+  FAIL 54 :54 eyebrow "/ DEMO" before <h1>
+components/StudentProgress.tsx
+  FAIL 19 :10 dash "—" in copy
+  FAIL 54 :10 eyebrow "ILLUSTRATIVE CLASSMATES / DEMO" before <h3>
+  FAIL 54 :12 eyebrow "YOUR HSC LEARNING / DEMO" before <h2>
+http://127.0.0.1:3000/
+  FAIL 40 :1 [1440px] a field's edge is under 3:1 against what surrounds it: select 1.39:1, select 1.39:1, select 1.39:1 | fix: Draw the field in --color-muted, or fill it a step off the surface it sits on
+  FAIL 49a :1 [320px] control "How do students join an academy?" wraps to 2 lines (button.faq-trigger) | fix: Shorten the label or set nowrap
+  REFLEX 3 :1 [1440px] equal columns of icon-above-heading tiles (div.feature-row) | fix: Vary the widths, set the icon inline with the heading, or drop the icons
+  REFLEX 39b :1 [1440px] control height outside 44 to 52px: button.footer-top 40px | fix: Marketing controls stand 44 to 52px; app UI 32 to 40px with a 44px hit target
+  REFLEX 71 :1 [1440px] heads nearer what precedes them than what they head: h2 "Tools for your nex" 16px over, 65px under; h2 "Before… | fix: At least twice the space above a head as below it
+  REFLEX 75 :1 [1440px] text that strains the eye: span.course-subject at 10.4px, span.art-bottom at 10.4px, small at 9.3px, span.cour… | fix: Running text 12px or more (16px for body), functional text 11px or more, multi-line prose leaded 1.3 or more
+  WARN F20 :1 [1440px] div.actions leaves one item alone on its last row (2 + 1) | fix: Change the count or the columns so the last row is not an orphan
+  NOTE 44c :1 [1440px] hero visual sits 238px from the text and 294px from the viewport edge | fix: Bring the visual to within 48 to 120px of the text; never pin it to the corner
+  NOTE 58 :1 [1440px] 124 words on one screen (from y=300) | fix: One idea per screen: cut to about 80 words, make the section an object
+  NOTE 58 :1 [1440px] hero carries 4 text blocks before its actions | fix: Headline, one sentence, actions; delete the rest
+  NOTE 59 :1 [1440px] 15 sections | fix: Six to nine sections a page, hero and footer included; merge or cut
+  NOTE 77 :1 [1440px] 6 thin sections: div.ticker (100% wide, no mass); "Tools for your next HSC less" (59% wide); div.stats-strip (… | fix: Widen the body to ten of twelve columns and give it mass: a visual 300px tall or more, a set of three across, rows, or a statement (layout.md § 4 and § 5)
+http://127.0.0.1:3000/admin/dashboard
+  FAIL 40 :1 [1440px] a field's edge is under 3:1 against what surrounds it: input 1.39:1
+  REFLEX 75 :1 [1440px] text that strains the eye: small at 10.4px, small at 10.7px, small at 10.9px, small at 10.9px
+  NOTE 44c :1 [1440px] hero ends at 246px of a 900px screen | fix: Fill the first screen with the visual or the headline, not with copy
+  NOTE 58 :1 [1440px] 99 words on one screen (from y=0)
+  NOTE 59 :1 [1440px] smallest gap between sections is 32px (gaps: 32) | fix: 120px or more between sections, by the --section-gap steps
+  NOTE 77 :1 [1440px] 2 sections, hero and footer included | fix: A landing strip, not a page: six to nine sections, five on a thin prompt (layout.md § 3)
+http://127.0.0.1:3000/student/dashboard
+  FAIL 40 :1 [1440px] a field's edge is under 3:1 against what surrounds it: input 1.39:1, select 1.39:1
+  REFLEX 75 :1 [1440px] text that strains the eye: small at 10.4px, small at 10.7px
+  NOTE 44c :1 [1440px] hero ends at 525px of a 900px screen
+  NOTE 58 :1 [1440px] 151 words on one screen (from y=600)
+  NOTE 58 :1 [1440px] hero carries 3 text blocks before its actions
+  NOTE 59 :1 [1440px] smallest gap between sections is 32px (gaps: 32)
+  NOTE 77 :1 [1440px] 2 sections, hero and footer included
+  NOTE 79 :1 [1440px] 408px of nothing between the hero's last content (y 492) and the fold | fix: Centre the content in the screen and grow the visual or the head (layout.md § 6); never fill it with copy
+http://127.0.0.1:3000/teacher/dashboard
+  FAIL 40 :1 [1440px] a field's edge is under 3:1 against what surrounds it: input 1.39:1
+  REFLEX 75 :1 [1440px] text that strains the eye: small at 10.4px, small at 10.7px, small at 10.9px, small at 10.9px
+  NOTE 44c :1 [1440px] hero ends at 246px of a 900px screen
+  NOTE 58 :1 [1440px] 104 words on one screen (from y=0)
+  NOTE 59 :1 [1440px] smallest gap between sections is 32px (gaps: 32)
+  NOTE 77 :1 [1440px] 2 sections, hero and footer included
+components/DemoFlows.tsx
+  FAIL 54 :79 eyebrow "INVOICE / DEMO" before <h1>
+  WARN 49 :25 long clickable label "Simulate successful payment" without nowrap | fix: Shorten the label or set nowrap
+  WARN 70 :1 a script prints success ("PAYMENT CONFIRMED") with no request behind it | fix: No success state until the form posts somewhere; an empty data-endpoint and a handoff note
+components/StudentCourseDetails.tsx
+  FAIL 54 :9 eyebrow "HSC / DEMO COURSE" before <h2>
+  FAIL 54 :9 eyebrow "INSTRUCTOR / DEMO" before <h3>
+components/StudyTools.tsx
+  FAIL 54 :17 eyebrow "DEMO STUDY TOOL" before <h3>
+  FAIL 54 :18 eyebrow "HSC PHYSICS / DEMO DECK" before <h3>
+  FAIL 54 :21 eyebrow "DEMO DISCUSSION" before <h2>
+  FAIL 54 :22 eyebrow "YOUR STUDY TOOLKIT / DEMO" before <h2>
+  WARN 49 :18 long clickable label "Tap to reveal answer Tap to return" without nowrap
+app/globals.css
+  FAIL 62 :2748 .sidebar is hidden at rest (visibility: hidden) and depends on a script to appear | fix: Visible by default: scope the hidden state under a .js class the script adds, or animate from visible with @starting-style
+  REFLEX 7b :118 pure #fff: color: var(--white) (.button) | fix: Tint the base toward the anchor hue
+  REFLEX 7b :133 pure #fff: background: var(--white) (.button.secondary)
+  REFLEX 7b :222 pure #fff: color: var(--white) (.hero-visual)
+  REFLEX 7b :240 pure #fff: color: var(--white) (.cap-circle)
+  REFLEX 7b :250 pure #fff: background: var(--white) (.float-card)
+  REFLEX 7b :301 pure #fff: color: var(--white) (.teal-icon)
+  REFLEX 7b :322 pure #fff: color: var(--white) (.stats-strip)
+  REFLEX 7b :373 pure #fff: background: var(--white) (.feature-card,.paper,.course-card,.metric,.price-card)
+  REFLEX 7b :428 pure #fff: background: var(--white) (.step)
+  REFLEX 7b :455 pure #fff: color: var(--white) (.teacher-panel-inner)
+  REFLEX 7b :585 pure #fff: color: var(--white) (.teal-section)
+  REFLEX 7b :638 pure #fff: background: var(--white) (.comparison)
+  REFLEX 7b :735 pure #fff: color: var(--white) (footer)
+  REFLEX 7b :824 pure #fff: background: var(--white) (.auth-layout)
+  REFLEX 7b :832 pure #fff: color: var(--white) (.auth-art)
+  REFLEX 7b :877 pure #fff: background: var(--white) (.role-tabs button.active)
+  REFLEX 7b :892 pure #fff: background: var(--white) (input,textarea,select)
+  REFLEX 7b :1028 pure #fff: background: var(--white) (.sidebar nav a)
+  REFLEX 7b :1041 pure #fff: background: var(--white) (.side-plan)
+  REFLEX 7b :1228 pure #fff: color: var(--white) (.video-placeholder)
+  REFLEX 7b :1235 pure #fff: color: var(--white) (.video-placeholder p)
+  REFLEX 7b :1285 pure #fff: background: var(--white) (.payment-options button)
+  REFLEX 7b :1305 pure #fff: background: var(--white) (.certificate)
+  REFLEX 7b :1678 pure #fff: background: var(--white) (.lesson-choice)
+  REFLEX 7b :1705 pure #fff: color: var(--white) (.lilac)
+  REFLEX 7b :1724 pure #fff: background: var(--white) (.workspace,body)
+  REFLEX 7b :1772 pure #fff: background: var(--white) (.ticker)
+  REFLEX 7b :1805 pure #fff: color: var(--white) (.js .back-to-top)
+  REFLEX 7b :1871 pure #fff: color: var(--white) (.footer-top)
+  REFLEX 7b :2182 pure #fff: color: var(--white) (.continue-card)
+  REFLEX 7b :2185 pure #fff: color: var(--white) (.continue-card p)
+  REFLEX 7b :2324 pure #fff: color: var(--white) (.reward-toasts>div)
+  REFLEX 7b :2368 pure #fff: color: var(--white) (.flashcard-back)
+  REFLEX 7b :2533 pure #fff: background: var(--white) (.course-card:hover .course-preview,.course-card:focus-within .course-preview)
+  REFLEX 7b :2735 pure #fff: background: var(--white) (.dash-search.search-open)
+  REFLEX 7b :3035 pure #fff: background: var(--white) (:where(input, textarea, select):active)
+  REFLEX 7b :3064 pure #fff: color: var(--white) (.float-icon.teal-icon)
+  REFLEX 7b :3067 pure #fff: background: var(--white) (.ticker-toggle)
+  REFLEX 7b :3093 pure #fff: color: var(--white) (.preview-card, .preview-card.lime-card)
+  REFLEX 7b :3117 pure #fff: background: var(--white) (.sidebar nav a:hover)
+  REFLEX 7b :3120 pure #fff: background: var(--white) (.metrics)
+  WARN 3 :1628 side stripe border-left: 4px solid var(--orange) on .demo-notice | fix: Hairline all round, none, or an accent square
+  WARN 11 :1883 the hover lift (translateY plus shadow) on 3 selectors (.button, .feature-card, .course-card) | fix: One signal per element; the same lift on every card is the template
+  WARN 40 :118 2.80:1 < 4.5:1 on .button | fix: Raise the contrast to threshold
+  WARN 40 :139 3.35:1 < 4.5:1 on .button.secondary:hover
+  WARN 40 :168 3.35:1 < 4.5:1 on .pill,.tag
+  WARN 40 :206 3.61:1 < 4.5:1 on .avatar-stack i
+  WARN 40 :222 2.80:1 < 4.5:1 on .hero-visual
+  WARN 40 :240 2.80:1 < 4.5:1 on .cap-circle
+  WARN 40 :291 2.64:1 < 4.5:1 on .float-icon
+  WARN 40 :394 2.64:1 < 4.5:1 on .icon-box
+  WARN 40 :1705 1.06:1 < 4.5:1 on .lilac
+  WARN 40 :1805 2.80:1 < 4.5:1 on .js .back-to-top
+  WARN 40 :2478 2.64:1 < 4.5:1 on .empty-illustration
+  WARN 41 :599 dark surface (L 37%) on .preview-card sets no text colour | fix: Swap text to paper in the same rule
+  WARN F5 :965 icon-in-coloured-circle coin: .profile-chip>span,.round-icon | fix: Drop the tinted coin; set the icon at text size in currentColor
+  WARN F5 :1341 icon-in-coloured-circle coin: .payment-icon
+  WARN F6 :337 numeric selector .stats-inner b at display size without tabular figures | fix: Add font-variant-numeric: tabular-nums
+  WARN F6 :343 numeric selector .stats-inner span,.stats-inner small at display size without tabular figures
+  WARN F6 :671 numeric selector .price-card h3 at display size without tabular figures
+  WARN F6 :675 numeric selector .price-card h3 small at display size without tabular figures
+  WARN F6 :1181 numeric selector .table-row,.simple-row at display size without tabular figures
+  WARN F6 :1189 numeric selector .table-row small,.simple-row small at display size without tabular figures
+  WARN F6 :1207 numeric selector .detail-stats span at display size without tabular figures
+  WARN F7 :3074 same container recipe on 6 selectors (.feature-row .feature-card, .toolkit-grid .pape…...) | fix: Vary weight, radius, or fill by role; not every box is the same box
+  WARN F15 :1 6 different column gaps across multi-column sections (104px, 24px, 72px, 32px, clamp(24px,5vw,64px), 48px) | fix: One column gap for every multi-column section
+  WARN F24 :376 a hairline border under a wide soft shadow on .feature-card,.paper,.course-card,.metric,.price-card | fix: Commit to one: a defined edge, or elevation by shadow
+.hallmark/before.json
+  WARN kept :1 headings gone or reworded since the before record: your academy, online — in minutes., make a little progress, every day., learning that fits your life., find a course you love, learn, practise and grow, make space for great teaching., your academy. your own space., quick preview · demo and 10 more | fix: Restore it, or record it in the stamp: /* Hallmark · reworded "<old>" to "<new>" · <the gate that named it> */ or dropped <item> · <the reason>
+  WARN kept :1 figures gone or reworded since the before record: 2:26, 58seconds
+sloplint: 26 FAIL, 48 REFLEX, 32 WARN, 19 NOTE across 104 file(s) and 4 URL(s).
+kept: links 132/132, fields 4/4, handlers 59/59, headings 37/55, figures 13/15; before 230 FAIL, 143 REFLEX, now 26 FAIL, 48 REFLEX
+compare: .hallmark/compare.html shows before and after side by side

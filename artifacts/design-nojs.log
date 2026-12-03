@@ -1,0 +1,7 @@
+{
+  hiddenReveals: 0,
+  headline: 'Your Academy,OnlineIn Minutes.',
+  navVisible: 'flex',
+  overflow: 390,
+  faq: '.faq-item{display:none}What is EduNest?EduNest is a demo learning platform concept for teachers, coaching centres and students in Bangladesh.Can I start for free?The Free plan includes 50 seats and does not require a card.How do students enrol?Students can browse a course, review its details and follow the demo enrolment flow.Can I accept bKash or Nagad?The checkout illustrates bKash and Nagad. Real payment processing will require a provider integration.What is EduNest?Can I start for free?How do students enrol?Can I accept bKash or Nagad?'
+}

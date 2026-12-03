@@ -1,0 +1,272 @@
+{
+  "target": "components/help",
+  "filesScanned": 2,
+  "files": [
+    "components/help/HelpChat.tsx",
+    "components/help/HelpMessage.tsx"
+  ],
+  "violations": [
+    {
+      "ruleId": "SLOP-UX-003",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "error",
+      "file": "components/help/HelpChat.tsx",
+      "line": 50,
+      "column": 5,
+      "message": "Missing focus-visible treatment.",
+      "evidence": "help-launcher",
+      "recommendation": "Add a high-contrast focus-visible ring with sufficient offset and theme parity."
+    },
+    {
+      "ruleId": "SLOP-UX-004",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "warning",
+      "file": "components/help/HelpChat.tsx",
+      "line": 50,
+      "column": 5,
+      "message": "Missing hover state.",
+      "evidence": "help-launcher",
+      "recommendation": "Add an intentional hover state using explicit color, border, or opacity tokens."
+    },
+    {
+      "ruleId": "SLOP-UX-005",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "warning",
+      "file": "components/help/HelpChat.tsx",
+      "line": 50,
+      "column": 5,
+      "message": "Missing active state.",
+      "evidence": "help-launcher",
+      "recommendation": "Add pressed feedback without shifting layout; use transform or explicit surface tokens."
+    },
+    {
+      "ruleId": "SLOP-UX-003",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "error",
+      "file": "components/help/HelpChat.tsx",
+      "line": 61,
+      "column": 48,
+      "message": "Missing focus-visible treatment.",
+      "evidence": "<button>",
+      "recommendation": "Add a high-contrast focus-visible ring with sufficient offset and theme parity."
+    },
+    {
+      "ruleId": "SLOP-UX-004",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "warning",
+      "file": "components/help/HelpChat.tsx",
+      "line": 61,
+      "column": 48,
+      "message": "Missing hover state.",
+      "evidence": "",
+      "recommendation": "Add an intentional hover state using explicit color, border, or opacity tokens."
+    },
+    {
+      "ruleId": "SLOP-UX-005",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "warning",
+      "file": "components/help/HelpChat.tsx",
+      "line": 61,
+      "column": 48,
+      "message": "Missing active state.",
+      "evidence": "",
+      "recommendation": "Add pressed feedback without shifting layout; use transform or explicit surface tokens."
+    },
+    {
+      "ruleId": "SLOP-UX-003",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "error",
+      "file": "components/help/HelpChat.tsx",
+      "line": 61,
+      "column": 215,
+      "message": "Missing focus-visible treatment.",
+      "evidence": "<button>",
+      "recommendation": "Add a high-contrast focus-visible ring with sufficient offset and theme parity."
+    },
+    {
+      "ruleId": "SLOP-UX-004",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "warning",
+      "file": "components/help/HelpChat.tsx",
+      "line": 61,
+      "column": 215,
+      "message": "Missing hover state.",
+      "evidence": "",
+      "recommendation": "Add an intentional hover state using explicit color, border, or opacity tokens."
+    },
+    {
+      "ruleId": "SLOP-UX-005",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "warning",
+      "file": "components/help/HelpChat.tsx",
+      "line": 61,
+      "column": 215,
+      "message": "Missing active state.",
+      "evidence": "",
+      "recommendation": "Add pressed feedback without shifting layout; use transform or explicit surface tokens."
+    },
+    {
+      "ruleId": "SLOP-UX-003",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "error",
+      "file": "components/help/HelpChat.tsx",
+      "line": 66,
+      "column": 129,
+      "message": "Missing focus-visible treatment.",
+      "evidence": "<button>",
+      "recommendation": "Add a high-contrast focus-visible ring with sufficient offset and theme parity."
+    },
+    {
+      "ruleId": "SLOP-UX-004",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "warning",
+      "file": "components/help/HelpChat.tsx",
+      "line": 66,
+      "column": 129,
+      "message": "Missing hover state.",
+      "evidence": "",
+      "recommendation": "Add an intentional hover state using explicit color, border, or opacity tokens."
+    },
+    {
+      "ruleId": "SLOP-UX-005",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "warning",
+      "file": "components/help/HelpChat.tsx",
+      "line": 66,
+      "column": 129,
+      "message": "Missing active state.",
+      "evidence": "",
+      "recommendation": "Add pressed feedback without shifting layout; use transform or explicit surface tokens."
+    },
+    {
+      "ruleId": "SLOP-UX-003",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "error",
+      "file": "components/help/HelpChat.tsx",
+      "line": 71,
+      "column": 447,
+      "message": "Missing focus-visible treatment.",
+      "evidence": "help-send",
+      "recommendation": "Add a high-contrast focus-visible ring with sufficient offset and theme parity."
+    },
+    {
+      "ruleId": "SLOP-UX-004",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "warning",
+      "file": "components/help/HelpChat.tsx",
+      "line": 71,
+      "column": 447,
+      "message": "Missing hover state.",
+      "evidence": "help-send",
+      "recommendation": "Add an intentional hover state using explicit color, border, or opacity tokens."
+    },
+    {
+      "ruleId": "SLOP-UX-005",
+      "pillar": "ux",
+      "category": "ux",
+      "severity": "warning",
+      "file": "components/help/HelpChat.tsx",
+      "line": 71,
+      "column": 447,
+      "message": "Missing active state.",
+      "evidence": "help-send",
+      "recommendation": "Add pressed feedback without shifting layout; use transform or explicit surface tokens."
+    }
+  ],
+  "score": 86,
+  "designCraftScore": 86,
+  "pillarScores": [
+    {
+      "id": "color",
+      "code": "SLOP-COLOR",
+      "name": "Color & Contrast",
+      "score": 100,
+      "grade": "A+",
+      "violations": 0
+    },
+    {
+      "id": "typography",
+      "code": "SLOP-TYPE",
+      "name": "Typography & Hierarchy",
+      "score": 100,
+      "grade": "A+",
+      "violations": 0
+    },
+    {
+      "id": "layout",
+      "code": "SLOP-LAYOUT",
+      "name": "Layout & Spatial Rhythm",
+      "score": 100,
+      "grade": "A+",
+      "violations": 0
+    },
+    {
+      "id": "surface",
+      "code": "SLOP-SURFACE",
+      "name": "Surface & Elevation",
+      "score": 100,
+      "grade": "A+",
+      "violations": 0
+    },
+    {
+      "id": "copy",
+      "code": "SLOP-COPY",
+      "name": "Copy & Microcopy",
+      "score": 100,
+      "grade": "A+",
+      "violations": 0
+    },
+    {
+      "id": "ux",
+      "code": "SLOP-UX",
+      "name": "Interaction & Motion",
+      "score": 0,
+      "grade": "F",
+      "violations": 15
+    },
+    {
+      "id": "token",
+      "code": "SLOP-TOKEN",
+      "name": "Theme & Token Architecture",
+      "score": 100,
+      "grade": "A+",
+      "violations": 0
+    }
+  ],
+  "grade": "B",
+  "summary": {
+    "errors": 5,
+    "warnings": 10,
+    "infos": 0,
+    "byRule": {
+      "SLOP-UX-003": 5,
+      "SLOP-UX-004": 5,
+      "SLOP-UX-005": 5
+    },
+    "byCategory": {
+      "color": 0,
+      "layout": 0,
+      "elevation": 0,
+      "typography": 0,
+      "spacing": 0,
+      "copy": 0,
+      "ux": 15,
+      "token": 0
+    }
+  },
+  "refactoringPrompt": "# unslop refactoring brief\n\nDesign Craft Score: 86/100 (B).\n\nRefactor the violations below without changing product behavior or content. Reuse semantic tokens; do not swap one set of arbitrary values for another.\n\n## Required changes\n\n### components/help/HelpChat.tsx:50:5 — SLOP-UX-003\n- Problem: Missing focus-visible treatment.\n- Evidence: `help-launcher`\n- Change: Add a high-contrast focus-visible ring with sufficient offset and theme parity.\n\n### components/help/HelpChat.tsx:50:5 — SLOP-UX-004\n- Problem: Missing hover state.\n- Evidence: `help-launcher`\n- Change: Add an intentional hover state using explicit color, border, or opacity tokens.\n\n### components/help/HelpChat.tsx:50:5 — SLOP-UX-005\n- Problem: Missing active state.\n- Evidence: `help-launcher`\n- Change: Add pressed feedback without shifting layout; use transform or explicit surface tokens.\n\n### components/help/HelpChat.tsx:61:48 — SLOP-UX-003\n- Problem: Missing focus-visible treatment.\n- Evidence: `<button>`\n- Change: Add a high-contrast focus-visible ring with sufficient offset and theme parity.\n\n### components/help/HelpChat.tsx:61:48 — SLOP-UX-004\n- Problem: Missing hover state.\n- Evidence: ``\n- Change: Add an intentional hover state using explicit color, border, or opacity tokens.\n\n### components/help/HelpChat.tsx:61:48 — SLOP-UX-005\n- Problem: Missing active state.\n- Evidence: ``\n- Change: Add pressed feedback without shifting layout; use transform or explicit surface tokens.\n\n### components/help/HelpChat.tsx:61:215 — SLOP-UX-003\n- Problem: Missing focus-visible treatment.\n- Evidence: `<button>`\n- Change: Add a high-contrast focus-visible ring with sufficient offset and theme parity.\n\n### components/help/HelpChat.tsx:61:215 — SLOP-UX-004\n- Problem: Missing hover state.\n- Evidence: ``\n- Change: Add an intentional hover state using explicit color, border, or opacity tokens.\n\n### components/help/HelpChat.tsx:61:215 — SLOP-UX-005\n- Problem: Missing active state.\n- Evidence: ``\n- Change: Add pressed feedback without shifting layout; use transform or explicit surface tokens.\n\n### components/help/HelpChat.tsx:66:129 — SLOP-UX-003\n- Problem: Missing focus-visible treatment.\n- Evidence: `<button>`\n- Change: Add a high-contrast focus-visible ring with sufficient offset and theme parity.\n\n### components/help/HelpChat.tsx:66:129 — SLOP-UX-004\n- Problem: Missing hover state.\n- Evidence: ``\n- Change: Add an intentional hover state using explicit color, border, or opacity tokens.\n\n### components/help/HelpChat.tsx:66:129 — SLOP-UX-005\n- Problem: Missing active state.\n- Evidence: ``\n- Change: Add pressed feedback without shifting layout; use transform or explicit surface tokens.\n\n### components/help/HelpChat.tsx:71:447 — SLOP-UX-003\n- Problem: Missing focus-visible treatment.\n- Evidence: `help-send`\n- Change: Add a high-contrast focus-visible ring with sufficient offset and theme parity.\n\n### components/help/HelpChat.tsx:71:447 — SLOP-UX-004\n- Problem: Missing hover state.\n- Evidence: `help-send`\n- Change: Add an intentional hover state using explicit color, border, or opacity tokens.\n\n### components/help/HelpChat.tsx:71:447 — SLOP-UX-005\n- Problem: Missing active state.\n- Evidence: `help-send`\n- Change: Add pressed feedback without shifting layout; use transform or explicit surface tokens.\n\n## Acceptance criteria\n- Use one coherent type scale and no more than three font weights per component tree.\n- Put display headings on a tight tracking token and all numeric UI on tabular figures.\n- Derive spacing and radii from semantic tokens with no same-element utility conflicts.\n- Replace heavy raw elevation with subtle borders and intentional layered tokens.\n- Run `npx -y unslop-mcp audit .` and manually verify contrast, focus, responsive layout, and reduced motion."
+}

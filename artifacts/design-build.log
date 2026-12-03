@@ -1,0 +1,114 @@
+
+> edunest@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.29
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 3.9s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/87) ...
+   Generating static pages (21/87) 
+   Generating static pages (43/87) 
+   Generating static pages (65/87) 
+ ✓ Generating static pages (87/87)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                      Size  First Load JS
+┌ ○ /                                           135 B         196 kB
+├ ○ /_not-found                                  1 kB         104 kB
+├ ƒ /[...slug]                                  135 B         196 kB
+├ ○ /about                                      135 B         196 kB
+├ ○ /admin/academies-list                       135 B         196 kB
+├ ○ /admin/academy-detail                       134 B         196 kB
+├ ○ /admin/admin-notifications                  135 B         196 kB
+├ ○ /admin/content-moderation                   135 B         196 kB
+├ ○ /admin/course-details                       133 B         196 kB
+├ ○ /admin/dashboard                            136 B         196 kB
+├ ○ /admin/platform-analytics                   135 B         196 kB
+├ ○ /admin/platform-finance-revenue             134 B         196 kB
+├ ○ /admin/search-results                       135 B         196 kB
+├ ○ /admin/subscription-plans-management        135 B         196 kB
+├ ○ /admin/support-tickets                      135 B         196 kB
+├ ○ /admin/system-settings                      134 B         196 kB
+├ ○ /admin/user-detail                          135 B         196 kB
+├ ○ /admin/users-management                     135 B         196 kB
+├ ○ /blog                                       135 B         196 kB
+├ ○ /choose-your-role                           136 B         196 kB
+├ ○ /contact                                    134 B         196 kB
+├ ○ /create-your-academy                        136 B         196 kB
+├ ○ /faq                                        135 B         196 kB
+├ ○ /features                                   135 B         196 kB
+├ ○ /forgot-password                            134 B         196 kB
+├ ○ /help-center                                135 B         196 kB
+├ ○ /invoice                                    136 B         196 kB
+├ ○ /login                                      135 B         196 kB
+├ ○ /payment-failed                             135 B         196 kB
+├ ○ /payment-success                            135 B         196 kB
+├ ○ /pricing                                    136 B         196 kB
+├ ○ /privacy                                    135 B         196 kB
+├ ○ /reset-password                             135 B         196 kB
+├ ○ /signup                                     134 B         196 kB
+├ ○ /student-profile-setup                      135 B         196 kB
+├ ○ /student/assignment-submission              134 B         196 kB
+├ ○ /student/browse-courses                     135 B         196 kB
+├ ○ /student/certificate-view                   135 B         196 kB
+├ ○ /student/course-details                     134 B         196 kB
+├ ○ /student/dashboard                          135 B         196 kB
+├ ○ /student/discussion-qanda                   135 B         196 kB
+├ ○ /student/discussion-thread-detail           135 B         196 kB
+├ ○ /student/enrolment-and-checkout             135 B         196 kB
+├ ○ /student/leaderboard                        135 B         196 kB
+├ ○ /student/lesson-player                      135 B         196 kB
+├ ○ /student/live-class-join                    134 B         196 kB
+├ ○ /student/my-certificates                    134 B         196 kB
+├ ○ /student/my-learning                        134 B         196 kB
+├ ○ /student/my-notes                           135 B         196 kB
+├ ○ /student/my-orders-payment-history          135 B         196 kB
+├ ○ /student/my-progress                        134 B         196 kB
+├ ○ /student/notifications                      134 B         196 kB
+├ ○ /student/profile-settings                   136 B         196 kB
+├ ○ /student/quiz-attempt                       135 B         196 kB
+├ ○ /student/quiz-result-review                 135 B         196 kB
+├ ○ /student/search-results                     135 B         196 kB
+├ ○ /student/wishlist                           134 B         196 kB
+├ ○ /teacher-profile-setup                      135 B         196 kB
+├ ○ /teacher/academy-branding-and-domain        135 B         196 kB
+├ ○ /teacher/announcements                      135 B         196 kB
+├ ○ /teacher/assignments                        134 B         196 kB
+├ ○ /teacher/certificates                       134 B         196 kB
+├ ○ /teacher/course-analytics                   135 B         196 kB
+├ ○ /teacher/course-builder                     134 B         196 kB
+├ ○ /teacher/course-details                     135 B         196 kB
+├ ○ /teacher/course-preview-as-student          135 B         196 kB
+├ ○ /teacher/course-reviews-and-ratings         136 B         196 kB
+├ ○ /teacher/dashboard                          135 B         196 kB
+├ ○ /teacher/digital-downloads                  135 B         196 kB
+├ ○ /teacher/discounts-and-coupons              135 B         196 kB
+├ ○ /teacher/earnings                           135 B         196 kB
+├ ○ /teacher/enrolment-approvals                134 B         196 kB
+├ ○ /teacher/lesson-editor                      135 B         196 kB
+├ ○ /teacher/live-classes                       135 B         196 kB
+├ ○ /teacher/my-courses                         134 B         196 kB
+├ ○ /teacher/my-subscription-and-billing        134 B         196 kB
+├ ○ /teacher/notifications                      135 B         196 kB
+├ ○ /teacher/payment-gateway-settings           134 B         196 kB
+├ ○ /teacher/payout-settings                    135 B         196 kB
+├ ○ /teacher/profile-settings                   135 B         196 kB
+├ ○ /teacher/quiz-builder                       135 B         196 kB
+├ ○ /teacher/quiz-results-and-grading           135 B         196 kB
+├ ○ /teacher/search-results                     135 B         196 kB
+├ ○ /teacher/staff-and-instructor-management    135 B         196 kB
+├ ○ /terms                                      135 B         196 kB
+└ ○ /verify-email                               135 B         196 kB
++ First Load JS shared by all                  103 kB
+  ├ chunks/1255-b84741b894bb9354.js           46.6 kB
+  ├ chunks/4bd1b696-f785427dddbba9fb.js       54.2 kB
+  └ other shared chunks (total)               1.93 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

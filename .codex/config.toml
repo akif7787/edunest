@@ -1,0 +1,4 @@
+[mcp_servers.unslop]
+command = "npx"
+args = ["-y", "unslop-mcp", "--mcp"]
+cwd = "/Users/ahanafakif/Desktop/EDUNEST CODE"

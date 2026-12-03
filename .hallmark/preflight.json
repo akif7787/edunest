@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-03",
+  "depth": "polish",
+  "genre": "playful",
+  "lockedSystem": "DESIGN_SYSTEM.md",
+  "audience": "Bangladesh teachers and HSC students",
+  "action": "Open an academy or enrol in an HSC demo course",
+  "preserve": [
+    "all routes, links, fields and handlers",
+    "demo facts and labels",
+    "light palette and local Inter/Noto fonts",
+    "Lenis 0.07 and responsive breakpoints"
+  ],
+  "edit": [
+    "app/globals.css",
+    "app/layout.tsx",
+    "components/App.tsx",
+    "components/LandingMotion.tsx",
+    "components/StudyTools.tsx",
+    "components/StudentProgress.tsx",
+    "components/DemoFlows.tsx",
+    "components/SmoothScroll.tsx",
+    "component metadata copy"
+  ],
+  "delete": [],
+  "baseline": {
+    "unslop": 36,
+    "hallmarkFail": 230,
+    "hallmarkReflex": 143,
+    "hallmarkWarn": 37
+  },
+  "waivers": [
+    "White surfaces and Inter are locked brand choices",
+    "Eyebrows remain but lose tracked capitals",
+    "Long landing sections and real content are required",
+    "Demo success states intentionally simulate payments; no real transaction",
+    "Compact app screens use app hierarchy, not marketing hero budgets"
+  ]
+}

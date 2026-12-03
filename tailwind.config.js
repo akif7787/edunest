@@ -1,0 +1,1 @@
+module.exports = {content:['./app/**/*.{js,ts,jsx,tsx}','./components/**/*.{js,ts,jsx,tsx}'],theme:{extend:{colors:{orange:'#F97316','deep-orange':'#EA580C',charcoal:'#1C1917',teal:'#0C4A42',lime:'#D9F24F',cream:'#FFF7ED',muted:'#78716C'},borderRadius:{card:'16px',button:'10px'},boxShadow:{card:'0 8px 24px rgba(28,25,23,.06)'}}},plugins:[]};

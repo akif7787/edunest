@@ -1,0 +1,8 @@
+render tier: 5 screenshots in /Users/ahanafakif/Desktop/EDUNEST CODE/.hallmark/shots (1280x800, 1440x900, 1920x1080 folds; 1440 and 375 full pages)
+components/help/HelpChat.tsx
+  FAIL 26a :1 no :focus-visible styling anywhere | fix: A focus ring at 3:1 or better, instant
+  REFLEX 26b :1 no :active styling anywhere | fix: All eight states; guard: not a form control, no aria-disabled anywhere
+  REFLEX 26b :1 no :disabled styling anywhere
+http://127.0.0.1:3000/
+  REFLEX 39b :1 [1440px] control height outside 44 to 52px: button.help-launcher 56px | fix: Marketing controls stand 44 to 52px; app UI 32 to 40px with a 44px hit target
+sloplint: 1 FAIL, 3 REFLEX, 0 WARN across 2 file(s) and 1 URL(s).

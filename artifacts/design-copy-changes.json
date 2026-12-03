@@ -1,0 +1,177 @@
+[
+  {
+    "file": "components/App.tsx",
+    "before": "A brighter way to teach & learn",
+    "after": "An online academy for Bangladesh"
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Your knowledge deserves a home. Create your own academy, share your courses, and help every learner grow.",
+    "after": "Open your academy, teach HSC courses and manage students with EduNest."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "<em>Online</em> \u2014 In Minutes",
+    "after": "Online<br/>In Minutes"
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Big ideas.<br/><b>Brighter futures.</b>",
+    "after": "Your courses.<br/><b>Your academy.</b>"
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "EVERYTHING YOU NEED",
+    "after": "Academy tools"
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "All the tools to teach, learn and stay connected, together in one welcoming place.",
+    "after": "Video lessons, quizzes, live classes and assignments for your academy."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Learning that fits<br/>your life.",
+    "after": "Your HSC course,<br/>at your pace."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Find the right course, learn at your pace and celebrate every step forward.",
+    "after": "Browse HSC courses, enrol and work through lessons and quizzes."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Find a course you love",
+    "after": "Choose an HSC course"
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Learn, practise and grow",
+    "after": "Watch lessons and practise"
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Make space for<br/>great teaching.",
+    "after": "Rahman\u2019s courses.<br/>One academy."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Your academy.<br/>Your own space.",
+    "after": "Teach from your<br/>own academy."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "A few simple steps from a good idea to a place of your own.",
+    "after": "Sign up, choose your role and open your EduNest dashboard."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "A dashboard for teachers and students.",
+    "after": "Inside EduNest\u2019s dashboards."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "A thoughtful space for every side of learning.",
+    "after": "Manage your academy or pick up your next lesson."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "A home of your own for learning.",
+    "after": "An academy beyond the group chat."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Free to start.<br/>Room to grow.",
+    "after": "Your academy\u2019s<br/>first 50 seats."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Everything you need to take the first step.",
+    "after": "A Free plan for your academy."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Questions? We\u2019ve got you.",
+    "after": "Before you join EduNest."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "YOUR NEXT CHAPTER STARTS HERE",
+    "after": "Join EduNest"
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Swipe the table to compare all columns \u2192",
+    "after": "Scroll the table to compare all columns"
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "A brighter way to teach and learn.<br/>",
+    "after": "Online academies for Bangladesh.<br/>"
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "A little closer<br/>to your goals.",
+    "after": "Your HSC lessons.<br/>Your academy."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Your academy. Your next chapter.",
+    "after": "Teach or learn with Rahman Coaching Centre."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Let your expertise shine.",
+    "after": "Set up your teacher profile."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Make learning your own.",
+    "after": "Set up your student profile."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Thanks for reaching out.",
+    "after": "Demo message preview"
+  },
+  {
+    "file": "components/App.tsx",
+    "before": ">Send message<",
+    "after": ">Preview demo message<"
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Here\u2019s what\u2019s happening in your workspace today.",
+    "after": "Courses and activity at Rahman Coaching Centre."
+  },
+  {
+    "file": "components/App.tsx",
+    "before": "Your workspace, all in one place.",
+    "after": "Manage your EduNest demo workspace."
+  },
+  {
+    "file": "components/StudyTools.tsx",
+    "before": "Make a little progress, every day.",
+    "after": "Tools for your next HSC lesson."
+  },
+  {
+    "file": "components/StudyTools.tsx",
+    "before": "Your next idea belongs here",
+    "after": "Your HSC lesson notes"
+  },
+  {
+    "file": "components/StudentProgress.tsx",
+    "before": "A LITTLE LEARNING GOES A LONG WAY",
+    "after": "YOUR HSC LEARNING"
+  },
+  {
+    "file": "components/StudentProgress.tsx",
+    "before": "Small steps, meaningful milestones",
+    "after": "Your study milestones"
+  },
+  {
+    "file": "components/StudentProgress.tsx",
+    "before": "Find a course you enjoy and begin your learning journey.",
+    "after": "Choose an HSC course from Rahman Coaching Centre."
+  }
+]

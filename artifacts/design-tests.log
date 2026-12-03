@@ -1,0 +1,62 @@
+
+> edunest@1.0.0 test
+> node --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: grading requires 60 percent and checks answer positions
+ok 1 - grading requires 60 percent and checks answer positions
+  ---
+  duration_ms: 0.494459
+  type: 'test'
+  ...
+# Subtest: published demo course data and authored questions stay associated
+ok 2 - published demo course data and authored questions stay associated
+  ---
+  duration_ms: 0.155291
+  type: 'test'
+  ...
+# Subtest: revenue includes successful orders only and preserves the recorded amount
+ok 3 - revenue includes successful orders only and preserves the recorded amount
+  ---
+  duration_ms: 0.139625
+  type: 'test'
+  ...
+# Subtest: lesson rewards and daily goals are durable and idempotent
+ok 4 - lesson rewards and daily goals are durable and idempotent
+  ---
+  duration_ms: 1.007334
+  type: 'test'
+  ...
+# Subtest: streak survives yesterday, expires after a gap, handles month boundaries
+ok 5 - streak survives yesterday, expires after a gap, handles month boundaries
+  ---
+  duration_ms: 0.14575
+  type: 'test'
+  ...
+# Subtest: passing quiz earns once, a failed quiz gives activity without XP
+ok 6 - passing quiz earns once, a failed quiz gives activity without XP
+  ---
+  duration_ms: 0.135375
+  type: 'test'
+  ...
+# Subtest: focus completion rewards only an elapsed session and cannot be replayed
+ok 7 - focus completion rewards only an elapsed session and cannot be replayed
+  ---
+  duration_ms: 0.186625
+  type: 'test'
+  ...
+# Subtest: whole demo course unlocks Bookworm and third consecutive day unlocks On Fire
+ok 8 - whole demo course unlocks Bookworm and third consecutive day unlocks On Fire
+  ---
+  duration_ms: 0.090208
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 194.337416

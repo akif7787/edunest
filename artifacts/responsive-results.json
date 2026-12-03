@@ -1,0 +1,7746 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/login",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/signup",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/forgot-password",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/teacher/dashboard",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/dashboard",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/admin/dashboard",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/browse-courses",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/course-details",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/enrolment-and-checkout",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/payment-success",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/payment-failed",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/invoice",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/lesson-player",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/quiz-attempt",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/quiz-result-review",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/certificate-view",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/my-progress",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/my-learning",
+      "viewport": 320,
+      "scrollWidth": 320,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/teacher/my-courses",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/teacher/course-builder",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/teacher/earnings",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/teacher/profile-settings",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/admin/academies-list",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/admin/users-management",
+      "viewport": 320,
+      "scrollWidth": 320,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/admin/support-tickets",
+      "viewport": 320,
+      "scrollWidth": 320,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/blog",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/about",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/contact",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/faq",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/terms",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/privacy",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/my-notes",
+      "viewport": 320,
+      "scrollWidth": 320,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "path": "/student/leaderboard",
+      "viewport": 305,
+      "scrollWidth": 305,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/login",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/signup",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/forgot-password",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/teacher/dashboard",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/dashboard",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/admin/dashboard",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/browse-courses",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/course-details",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/enrolment-and-checkout",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/payment-success",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/payment-failed",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/invoice",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/lesson-player",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/quiz-attempt",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/quiz-result-review",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/certificate-view",
+      "viewport": 360,
+      "scrollWidth": 360,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/my-progress",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/my-learning",
+      "viewport": 360,
+      "scrollWidth": 360,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/teacher/my-courses",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/teacher/course-builder",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/teacher/earnings",
+      "viewport": 360,
+      "scrollWidth": 360,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/teacher/profile-settings",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/admin/academies-list",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/admin/users-management",
+      "viewport": 360,
+      "scrollWidth": 360,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/admin/support-tickets",
+      "viewport": 360,
+      "scrollWidth": 360,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/blog",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/about",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/contact",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/faq",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/terms",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/privacy",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/my-notes",
+      "viewport": 360,
+      "scrollWidth": 360,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "path": "/student/leaderboard",
+      "viewport": 345,
+      "scrollWidth": 345,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/login",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/signup",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/forgot-password",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/teacher/dashboard",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/dashboard",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/admin/dashboard",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/browse-courses",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/course-details",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/enrolment-and-checkout",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/payment-success",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/payment-failed",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/invoice",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/lesson-player",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/quiz-attempt",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/quiz-result-review",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/certificate-view",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/my-progress",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/my-learning",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/teacher/my-courses",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/teacher/course-builder",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/teacher/earnings",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/teacher/profile-settings",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/admin/academies-list",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/admin/users-management",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/admin/support-tickets",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/blog",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/about",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/contact",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/faq",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/terms",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/privacy",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/my-notes",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "path": "/student/leaderboard",
+      "viewport": 375,
+      "scrollWidth": 375,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/login",
+      "viewport": 768,
+      "scrollWidth": 768,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/signup",
+      "viewport": 768,
+      "scrollWidth": 768,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/forgot-password",
+      "viewport": 768,
+      "scrollWidth": 768,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/teacher/dashboard",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/dashboard",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/admin/dashboard",
+      "viewport": 768,
+      "scrollWidth": 768,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/browse-courses",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/course-details",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/enrolment-and-checkout",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/payment-success",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/payment-failed",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/invoice",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/lesson-player",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/quiz-attempt",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/quiz-result-review",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/certificate-view",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/my-progress",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/my-learning",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/teacher/my-courses",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/teacher/course-builder",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/teacher/earnings",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/teacher/profile-settings",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/admin/academies-list",
+      "viewport": 768,
+      "scrollWidth": 768,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/admin/users-management",
+      "viewport": 768,
+      "scrollWidth": 768,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/admin/support-tickets",
+      "viewport": 768,
+      "scrollWidth": 768,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/blog",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/about",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/contact",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/faq",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/terms",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/privacy",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/my-notes",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "path": "/student/leaderboard",
+      "viewport": 753,
+      "scrollWidth": 753,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/login",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/signup",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/forgot-password",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/teacher/dashboard",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/dashboard",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/admin/dashboard",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/browse-courses",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/course-details",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/enrolment-and-checkout",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/payment-success",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/payment-failed",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/invoice",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/lesson-player",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/quiz-attempt",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/quiz-result-review",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/certificate-view",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/my-progress",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/my-learning",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/teacher/my-courses",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/teacher/course-builder",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/teacher/earnings",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/teacher/profile-settings",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/admin/academies-list",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/admin/users-management",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/admin/support-tickets",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/blog",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/about",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/contact",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/faq",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/terms",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/privacy",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/my-notes",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "path": "/student/leaderboard",
+      "viewport": 1009,
+      "scrollWidth": 1009,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        },
+        {
+          "text": "HSC Physics by Rahman Sir",
+          "height": 24,
+          "width": 242.34375
+        },
+        {
+          "text": "View course ",
+          "height": 20.46875,
+          "width": 98.9375
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/login",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Back to home",
+          "height": 21.75,
+          "width": 89.75
+        },
+        {
+          "text": "Forgot password?",
+          "height": 15,
+          "width": 112.203125
+        },
+        {
+          "text": "Create an account",
+          "height": 17,
+          "width": 129.875
+        },
+        {
+          "text": "Open admin demo",
+          "height": 34.1875,
+          "width": 366.984375
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/signup",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Back to home",
+          "height": 21.75,
+          "width": 89.75
+        },
+        {
+          "text": "Log in",
+          "height": 17,
+          "width": 42.640625
+        },
+        {
+          "text": "Open admin demo",
+          "height": 34.1875,
+          "width": 366.984375
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/forgot-password",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Back to home",
+          "height": 21.75,
+          "width": 89.75
+        },
+        {
+          "text": "Log in",
+          "height": 17,
+          "width": 42.640625
+        },
+        {
+          "text": "Open admin demo",
+          "height": 34.1875,
+          "width": 366.984375
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/teacher/dashboard",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 753.828125
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/dashboard",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 749.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Open leaderboard",
+          "height": 20.46875,
+          "width": 114
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/admin/dashboard",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 725.078125
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/browse-courses",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 749.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        },
+        {
+          "text": "View course ",
+          "height": 20.46875,
+          "width": 98.9375
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        },
+        {
+          "text": "View course ",
+          "height": 20.46875,
+          "width": 98.9375
+        },
+        {
+          "text": "Save HSC Higher Mathematics to wishlist",
+          "height": 36,
+          "width": 36
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/course-details",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 749.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Physics reference: NASA Glenn",
+          "height": 20.46875,
+          "width": 199.140625
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/enrolment-and-checkout",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 764.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/payment-success",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/payment-failed",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/invoice",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/lesson-player",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 749.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "View all my notes",
+          "height": 20.46875,
+          "width": 110.625
+        },
+        {
+          "text": "Physics reference: NASA Glenn",
+          "height": 20.46875,
+          "width": 199.140625
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/quiz-attempt",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 749.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/quiz-result-review",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 749.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/certificate-view",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 749.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/my-progress",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 749.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Open leaderboard",
+          "height": 20.46875,
+          "width": 114
+        },
+        {
+          "text": "HSC Physics by Rahman Sir",
+          "height": 20.46875,
+          "width": 173.734375
+        },
+        {
+          "text": "HSC Physics by Rahman Sir",
+          "height": 20.46875,
+          "width": 173.734375
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/my-learning",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 764.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/teacher/my-courses",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 753.828125
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/teacher/course-builder",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 738.828125
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/teacher/earnings",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 753.828125
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/teacher/profile-settings",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 753.828125
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/admin/academies-list",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 725.078125
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "View details",
+          "height": 20.46875,
+          "width": 77.78125
+        },
+        {
+          "text": "View details",
+          "height": 20.46875,
+          "width": 77.78125
+        },
+        {
+          "text": "View details",
+          "height": 20.46875,
+          "width": 77.78125
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/admin/users-management",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 725.078125
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "View user details",
+          "height": 20.46875,
+          "width": 109.109375
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/admin/support-tickets",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 725.078125
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/blog",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/about",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/contact",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/faq",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "What is EduNest?",
+          "height": 24,
+          "width": 792
+        },
+        {
+          "text": "Can I start for free?",
+          "height": 24,
+          "width": 792
+        },
+        {
+          "text": "How do students join an academy?",
+          "height": 24,
+          "width": 792
+        },
+        {
+          "text": "Can I accept bKash or Nagad?",
+          "height": 24,
+          "width": 792
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/terms",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/privacy",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/my-notes",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 764.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "path": "/student/leaderboard",
+      "viewport": 1265,
+      "scrollWidth": 1265,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 749.5
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Open leaderboard",
+          "height": 20.46875,
+          "width": 114
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        },
+        {
+          "text": "HSC Physics by Rahman Sir",
+          "height": 25,
+          "width": 262.53125
+        },
+        {
+          "text": "View course ",
+          "height": 20.46875,
+          "width": 98.9375
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/login",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Back to home",
+          "height": 21.75,
+          "width": 89.75
+        },
+        {
+          "text": "Forgot password?",
+          "height": 15,
+          "width": 112.203125
+        },
+        {
+          "text": "Create an account",
+          "height": 17,
+          "width": 129.875
+        },
+        {
+          "text": "Open admin demo",
+          "height": 15,
+          "width": 104.015625
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/signup",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Back to home",
+          "height": 21.75,
+          "width": 89.75
+        },
+        {
+          "text": "Log in",
+          "height": 17,
+          "width": 42.640625
+        },
+        {
+          "text": "Open admin demo",
+          "height": 15,
+          "width": 104.015625
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/forgot-password",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Back to home",
+          "height": 21.75,
+          "width": 89.75
+        },
+        {
+          "text": "Log in",
+          "height": 17,
+          "width": 42.640625
+        },
+        {
+          "text": "Open admin demo",
+          "height": 15,
+          "width": 104.015625
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/teacher/dashboard",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 901
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/dashboard",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 896.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Open leaderboard",
+          "height": 20.46875,
+          "width": 114
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/admin/dashboard",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 872.25
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/browse-courses",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 896.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        },
+        {
+          "text": "View course ",
+          "height": 20.46875,
+          "width": 98.9375
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        },
+        {
+          "text": "View course ",
+          "height": 20.46875,
+          "width": 98.9375
+        },
+        {
+          "text": "Save HSC Higher Mathematics to wishlist",
+          "height": 36,
+          "width": 36
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/course-details",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 896.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Physics reference: NASA Glenn",
+          "height": 20.46875,
+          "width": 199.140625
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/enrolment-and-checkout",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 911.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/payment-success",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/payment-failed",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/invoice",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/lesson-player",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 896.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "View all my notes",
+          "height": 20.46875,
+          "width": 110.625
+        },
+        {
+          "text": "Physics reference: NASA Glenn",
+          "height": 20.46875,
+          "width": 199.140625
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/quiz-attempt",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 896.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/quiz-result-review",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 896.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/certificate-view",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 911.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/my-progress",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 896.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Open leaderboard",
+          "height": 20.46875,
+          "width": 114
+        },
+        {
+          "text": "HSC Physics by Rahman Sir",
+          "height": 20.46875,
+          "width": 173.734375
+        },
+        {
+          "text": "HSC Physics by Rahman Sir",
+          "height": 20.46875,
+          "width": 173.734375
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/my-learning",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 911.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/teacher/my-courses",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 901
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/teacher/course-builder",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 901
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/teacher/earnings",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 901
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/teacher/profile-settings",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 901
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/admin/academies-list",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 872.25
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "View details",
+          "height": 20.46875,
+          "width": 77.78125
+        },
+        {
+          "text": "View details",
+          "height": 20.46875,
+          "width": 77.78125
+        },
+        {
+          "text": "View details",
+          "height": 20.46875,
+          "width": 77.78125
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/admin/users-management",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 872.25
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "View user details",
+          "height": 20.46875,
+          "width": 109.109375
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/admin/support-tickets",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 872.25
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/blog",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/about",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/contact",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/faq",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "What is EduNest?",
+          "height": 24,
+          "width": 792
+        },
+        {
+          "text": "Can I start for free?",
+          "height": 24,
+          "width": 792
+        },
+        {
+          "text": "How do students join an academy?",
+          "height": 24,
+          "width": 792
+        },
+        {
+          "text": "Can I accept bKash or Nagad?",
+          "height": 24,
+          "width": 792
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/terms",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/privacy",
+      "viewport": 1425,
+      "scrollWidth": 1425,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/my-notes",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 911.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "path": "/student/leaderboard",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 911.671875
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Open leaderboard",
+          "height": 20.46875,
+          "width": 114
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        },
+        {
+          "text": "HSC Physics by Rahman Sir",
+          "height": 25,
+          "width": 262.53125
+        },
+        {
+          "text": "View course ",
+          "height": 20.46875,
+          "width": 98.9375
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/login",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Back to home",
+          "height": 21.75,
+          "width": 89.75
+        },
+        {
+          "text": "Forgot password?",
+          "height": 15,
+          "width": 112.203125
+        },
+        {
+          "text": "Create an account",
+          "height": 17,
+          "width": 129.875
+        },
+        {
+          "text": "Open admin demo",
+          "height": 15,
+          "width": 104.015625
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/signup",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Back to home",
+          "height": 21.75,
+          "width": 89.75
+        },
+        {
+          "text": "Log in",
+          "height": 17,
+          "width": 42.640625
+        },
+        {
+          "text": "Open admin demo",
+          "height": 15,
+          "width": 104.015625
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/forgot-password",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Back to home",
+          "height": 21.75,
+          "width": 89.75
+        },
+        {
+          "text": "Log in",
+          "height": 17,
+          "width": 42.640625
+        },
+        {
+          "text": "Open admin demo",
+          "height": 15,
+          "width": 104.015625
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/teacher/dashboard",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1371.390625
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/dashboard",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1367.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Open leaderboard",
+          "height": 20.46875,
+          "width": 114
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/admin/dashboard",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1342.640625
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/browse-courses",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1367.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        },
+        {
+          "text": "View course ",
+          "height": 20.46875,
+          "width": 98.9375
+        },
+        {
+          "text": "Save HSC Physics by Rahman Sir to wishlist",
+          "height": 36,
+          "width": 36
+        },
+        {
+          "text": "View course ",
+          "height": 20.46875,
+          "width": 98.9375
+        },
+        {
+          "text": "Save HSC Higher Mathematics to wishlist",
+          "height": 36,
+          "width": 36
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/course-details",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1367.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Physics reference: NASA Glenn",
+          "height": 20.46875,
+          "width": 199.140625
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/enrolment-and-checkout",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1382.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/payment-success",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/payment-failed",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/invoice",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/lesson-player",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1367.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "View all my notes",
+          "height": 20.46875,
+          "width": 110.625
+        },
+        {
+          "text": "Physics reference: NASA Glenn",
+          "height": 20.46875,
+          "width": 199.140625
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/quiz-attempt",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1367.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/quiz-result-review",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1367.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/certificate-view",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1382.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/my-progress",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1367.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Open leaderboard",
+          "height": 20.46875,
+          "width": 114
+        },
+        {
+          "text": "HSC Physics by Rahman Sir",
+          "height": 20.46875,
+          "width": 173.734375
+        },
+        {
+          "text": "HSC Physics by Rahman Sir",
+          "height": 20.46875,
+          "width": 173.734375
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/my-learning",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1382.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/teacher/my-courses",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1371.390625
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/teacher/course-builder",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1371.390625
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/teacher/earnings",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1371.390625
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/teacher/profile-settings",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1371.390625
+        },
+        {
+          "text": "MRMahmud RahmanAcademy owner · Demo",
+          "height": 38,
+          "width": 165.671875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/admin/academies-list",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1342.640625
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "View details",
+          "height": 20.46875,
+          "width": 77.78125
+        },
+        {
+          "text": "View details",
+          "height": 20.46875,
+          "width": 77.78125
+        },
+        {
+          "text": "View details",
+          "height": 20.46875,
+          "width": 77.78125
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/admin/users-management",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1342.640625
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "View user details",
+          "height": 20.46875,
+          "width": 109.109375
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/admin/support-tickets",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1342.640625
+        },
+        {
+          "text": "MRPlatform AdminPlatform administrator · Demo",
+          "height": 38,
+          "width": 194.421875
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/blog",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/about",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/contact",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/faq",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "What is EduNest?",
+          "height": 24,
+          "width": 792
+        },
+        {
+          "text": "Can I start for free?",
+          "height": 24,
+          "width": 792
+        },
+        {
+          "text": "How do students join an academy?",
+          "height": 24,
+          "width": 792
+        },
+        {
+          "text": "Can I accept bKash or Nagad?",
+          "height": 24,
+          "width": 792
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/terms",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/privacy",
+      "viewport": 1905,
+      "scrollWidth": 1905,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "Features",
+          "height": 23.046875,
+          "width": 60.65625
+        },
+        {
+          "text": "How it works",
+          "height": 23.046875,
+          "width": 90.171875
+        },
+        {
+          "text": "Pricing",
+          "height": 23.046875,
+          "width": 48.84375
+        },
+        {
+          "text": "FAQ",
+          "height": 23.046875,
+          "width": 28.203125
+        },
+        {
+          "text": "Log in",
+          "height": 23.046875,
+          "width": 42.125
+        },
+        {
+          "text": "EduNest.",
+          "height": 33,
+          "width": 108.9375
+        },
+        {
+          "text": "hello@edunest.app",
+          "height": 21,
+          "width": 438
+        },
+        {
+          "text": "About",
+          "height": 21,
+          "width": 219
+        },
+        {
+          "text": "Features",
+          "height": 21,
+          "width": 219
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/my-notes",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1382.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "path": "/student/leaderboard",
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": [
+        {
+          "text": "EduNest.",
+          "height": 27.203125,
+          "width": 108.9375
+        },
+        {
+          "text": "INPUT",
+          "height": 40,
+          "width": 1382.0625
+        },
+        {
+          "text": "ATAyesha TasnimStudent · Demo",
+          "height": 38,
+          "width": 155
+        },
+        {
+          "text": "Explore plans",
+          "height": 14,
+          "width": 77.9375
+        },
+        {
+          "text": "Log out",
+          "height": 14,
+          "width": 43.21875
+        },
+        {
+          "text": "Open leaderboard",
+          "height": 20.46875,
+          "width": 114
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/login",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/signup",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/forgot-password",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/teacher/dashboard",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/dashboard",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/admin/dashboard",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/browse-courses",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/course-details",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/enrolment-and-checkout",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/payment-success",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/payment-failed",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/invoice",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/lesson-player",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/quiz-attempt",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/quiz-result-review",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/certificate-view",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/my-progress",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/my-learning",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/teacher/my-courses",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/teacher/course-builder",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/teacher/earnings",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/teacher/profile-settings",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/admin/academies-list",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/admin/users-management",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/admin/support-tickets",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/blog",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/about",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/contact",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/faq",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/terms",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/privacy",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/my-notes",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "path": "/student/leaderboard",
+      "viewport": 829,
+      "scrollWidth": 829,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/login",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/signup",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/forgot-password",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/teacher/dashboard",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/dashboard",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/admin/dashboard",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/browse-courses",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/course-details",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/enrolment-and-checkout",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/payment-success",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/payment-failed",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/invoice",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/lesson-player",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/quiz-attempt",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/quiz-result-review",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/certificate-view",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/my-progress",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/my-learning",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/teacher/my-courses",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/teacher/course-builder",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/teacher/earnings",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/teacher/profile-settings",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/admin/academies-list",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/admin/users-management",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/admin/support-tickets",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/blog",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/about",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/contact",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/faq",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/terms",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/privacy",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/my-notes",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 740,
+      "height": 320,
+      "path": "/student/leaderboard",
+      "viewport": 725,
+      "scrollWidth": 725,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/login",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/signup",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/forgot-password",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": null,
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/teacher/dashboard",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/dashboard",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/admin/dashboard",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/browse-courses",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/course-details",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/enrolment-and-checkout",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/payment-success",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/payment-failed",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/invoice",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/lesson-player",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/quiz-attempt",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/quiz-result-review",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/certificate-view",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/my-progress",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/my-learning",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/teacher/my-courses",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/teacher/course-builder",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/teacher/earnings",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/teacher/profile-settings",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/admin/academies-list",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/admin/users-management",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/admin/support-tickets",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/blog",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/about",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/contact",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/faq",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/terms",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/privacy",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/my-notes",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "path": "/student/leaderboard",
+      "viewport": 785,
+      "scrollWidth": 785,
+      "bodyOverflow": "visible",
+      "header": "relative",
+      "overflow": [],
+      "smallTargets": []
+    }
+  ],
+  "exceptions": []
+}
